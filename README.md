@@ -1,8 +1,4 @@
 # Ariel Alan Cruz
-<p align="left">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=38BDF8&width=435&lines=Desarrollador+Backend+Java;Estudiante+de+Ing.+Inform%C3%A1tica" alt="Typing SVG" />
-</p>
-
 
 ---
 
